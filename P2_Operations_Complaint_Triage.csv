@@ -1,0 +1,601 @@
+case_id,reported_timestamp,device_name,country,true_severity,keyword_rule_prediction,sla_target_hours,resolution_hours,sla_breached,rework_cost_usd,complaint_text
+CAPA-5001,2026-08-24 07:00:00,RespiraVent 500,USA,Critical - Safety,Critical - Safety,24,14.5,0,4369.18,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5002,2026-05-03 01:00:00,InfusiPump Smart,Germany,Medium - Usability,Medium - Usability,168,88.5,0,147.64,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5003,2026-10-31 01:00:00,NeuroPulse Implant,Canada,High - Malfunction,High - Malfunction,72,30.3,0,4230.42,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5004,2026-04-19 07:00:00,CardioMonitor Pro X,Germany,Medium - Usability,Medium - Usability,168,67.3,0,101.91,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5005,2026-11-05 11:00:00,NeuroPulse Implant,USA,Medium - Usability,Medium - Usability,168,122.5,0,75.64,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5006,2026-10-24 03:00:00,InfusiPump Smart,USA,Low - Inquiry,Critical - Safety,336,131.3,0,151.35,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5007,2026-08-16 18:00:00,GlucoSense SaMD v3,Japan,Critical - Safety,High - Malfunction,24,16.6,0,1353.99,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5008,2026-11-21 12:00:00,RespiraVent 500,Germany,Medium - Usability,Critical - Safety,168,85.2,0,179.06,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5009,2026-07-14 20:00:00,InfusiPump Smart,Canada,High - Malfunction,High - Malfunction,72,58.5,0,1607.46,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5010,2026-08-20 02:00:00,CardioMonitor Pro X,Japan,Low - Inquiry,Low - Inquiry,336,387.2,1,232.61,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5011,2026-07-24 13:00:00,InfusiPump Smart,Germany,High - Malfunction,Low - Inquiry,72,61.3,0,165.72,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5012,2026-08-07 12:00:00,GlucoSense SaMD v3,Canada,High - Malfunction,Low - Inquiry,72,58.5,0,2437.14,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5013,2026-04-04 04:00:00,GlucoSense SaMD v3,Canada,High - Malfunction,High - Malfunction,72,30.3,0,1659.31,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5014,2026-07-22 03:00:00,NeuroPulse Implant,India,High - Malfunction,High - Malfunction,72,43.8,0,2175.5,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5015,2026-06-11 09:00:00,CardioMonitor Pro X,Japan,Low - Inquiry,Low - Inquiry,336,291.8,0,213.63,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5016,2026-10-24 07:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,65.1,0,50.77,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5017,2026-11-10 13:00:00,NeuroPulse Implant,UK,Low - Inquiry,Low - Inquiry,336,206.7,0,147.15,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5018,2026-10-31 06:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,190.4,1,240.8,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5019,2026-09-10 22:00:00,GlucoSense SaMD v3,UK,Low - Inquiry,High - Malfunction,336,304.5,0,177.43,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5020,2026-04-29 21:00:00,GlucoSense SaMD v3,Canada,Medium - Usability,Medium - Usability,168,118.0,0,285.08,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5021,2026-10-08 01:00:00,InfusiPump Smart,USA,Medium - Usability,Low - Inquiry,168,232.2,1,35.76,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5022,2026-06-10 15:00:00,RespiraVent 500,USA,Low - Inquiry,Low - Inquiry,336,434.5,1,58.62,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5023,2026-03-19 11:00:00,NeuroPulse Implant,USA,Low - Inquiry,Low - Inquiry,336,483.9,1,133.26,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5024,2026-05-20 17:00:00,InfusiPump Smart,Japan,High - Malfunction,High - Malfunction,72,56.1,0,1473.19,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5025,2026-09-24 01:00:00,RespiraVent 500,USA,Medium - Usability,Medium - Usability,168,229.6,1,222.25,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5026,2026-03-19 13:00:00,CardioMonitor Pro X,Japan,High - Malfunction,High - Malfunction,72,33.2,0,3679.11,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5027,2026-08-07 12:00:00,CardioMonitor Pro X,India,High - Malfunction,High - Malfunction,72,74.2,1,427.86,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5028,2026-08-01 11:00:00,InfusiPump Smart,USA,High - Malfunction,Low - Inquiry,72,57.2,0,1250.73,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5029,2026-08-26 22:00:00,NeuroPulse Implant,UK,Low - Inquiry,Low - Inquiry,336,462.6,1,205.28,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5030,2026-07-08 05:00:00,GlucoSense SaMD v3,Japan,Medium - Usability,High - Malfunction,168,183.0,1,237.83,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5031,2026-08-16 15:00:00,RespiraVent 500,Canada,Low - Inquiry,High - Malfunction,336,121.1,0,292.46,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5032,2026-08-16 19:00:00,CardioMonitor Pro X,UK,Critical - Safety,Critical - Safety,24,19.2,0,1713.11,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5033,2026-07-07 07:00:00,InfusiPump Smart,Canada,Critical - Safety,Critical - Safety,24,11.4,0,230.19,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5034,2026-08-16 15:00:00,InfusiPump Smart,UK,High - Malfunction,High - Malfunction,72,48.8,0,730.98,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5035,2026-09-28 07:00:00,NeuroPulse Implant,India,Medium - Usability,Medium - Usability,168,137.3,0,157.81,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5036,2026-09-30 06:00:00,NeuroPulse Implant,Canada,High - Malfunction,High - Malfunction,72,87.7,1,325.91,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5037,2026-11-14 21:00:00,CardioMonitor Pro X,India,Low - Inquiry,Low - Inquiry,336,170.7,0,231.75,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5038,2026-06-01 04:00:00,RespiraVent 500,Japan,Medium - Usability,Medium - Usability,168,183.4,1,202.4,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5039,2026-04-29 01:00:00,RespiraVent 500,UK,Medium - Usability,Medium - Usability,168,121.2,0,212.49,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5040,2026-08-23 08:00:00,InfusiPump Smart,Japan,Medium - Usability,Medium - Usability,168,159.8,0,129.96,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5041,2026-03-07 16:00:00,GlucoSense SaMD v3,India,High - Malfunction,High - Malfunction,72,39.5,0,2199.88,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5042,2026-03-08 20:00:00,RespiraVent 500,USA,Low - Inquiry,Critical - Safety,336,178.2,0,244.51,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5043,2026-09-02 12:00:00,RespiraVent 500,UK,Medium - Usability,Medium - Usability,168,69.1,0,283.84,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5044,2026-11-24 04:00:00,GlucoSense SaMD v3,Germany,Low - Inquiry,Low - Inquiry,336,222.9,0,295.56,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5045,2026-04-26 00:00:00,RespiraVent 500,Canada,High - Malfunction,High - Malfunction,72,28.4,0,2634.78,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5046,2026-11-16 04:00:00,CardioMonitor Pro X,India,Medium - Usability,Low - Inquiry,168,82.7,0,228.96,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5047,2026-11-10 14:00:00,RespiraVent 500,USA,Medium - Usability,Medium - Usability,168,104.4,0,282.66,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5048,2026-08-05 12:00:00,NeuroPulse Implant,UK,Critical - Safety,Low - Inquiry,24,16.6,0,1078.66,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5049,2026-04-27 16:00:00,GlucoSense SaMD v3,Japan,Low - Inquiry,Low - Inquiry,336,394.1,1,165.43,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5050,2026-07-04 13:00:00,InfusiPump Smart,USA,Medium - Usability,Medium - Usability,168,98.0,0,288.05,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5051,2026-09-12 10:00:00,RespiraVent 500,Canada,Low - Inquiry,Medium - Usability,336,423.6,1,99.87,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5052,2026-11-24 00:00:00,InfusiPump Smart,Germany,Critical - Safety,Critical - Safety,24,33.2,1,2105.24,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5053,2026-06-15 17:00:00,NeuroPulse Implant,Germany,Low - Inquiry,Critical - Safety,336,331.0,0,112.51,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5054,2026-11-09 00:00:00,RespiraVent 500,Germany,High - Malfunction,High - Malfunction,72,32.8,0,209.41,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5055,2026-10-12 16:00:00,CardioMonitor Pro X,Germany,Medium - Usability,Medium - Usability,168,128.2,0,48.81,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5056,2026-07-13 12:00:00,InfusiPump Smart,India,Medium - Usability,Medium - Usability,168,163.8,0,95.6,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5057,2026-09-21 16:00:00,GlucoSense SaMD v3,India,High - Malfunction,High - Malfunction,72,33.7,0,3182.56,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5058,2026-08-29 17:00:00,RespiraVent 500,USA,Low - Inquiry,Low - Inquiry,336,221.5,0,240.83,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5059,2026-10-27 09:00:00,InfusiPump Smart,USA,Low - Inquiry,Low - Inquiry,336,427.1,1,234.6,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5060,2026-11-24 17:00:00,NeuroPulse Implant,Canada,Low - Inquiry,Low - Inquiry,336,214.6,0,247.34,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5061,2026-11-10 14:00:00,CardioMonitor Pro X,USA,Low - Inquiry,High - Malfunction,336,338.1,1,108.05,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5062,2026-08-23 02:00:00,RespiraVent 500,UK,Medium - Usability,Low - Inquiry,168,144.6,0,110.79,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5063,2026-07-16 18:00:00,NeuroPulse Implant,Canada,Low - Inquiry,Low - Inquiry,336,358.8,1,200.58,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5064,2026-05-03 14:00:00,InfusiPump Smart,India,Low - Inquiry,Medium - Usability,336,206.9,0,34.55,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5065,2026-10-01 08:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,242.3,1,56.79,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5066,2026-05-27 02:00:00,GlucoSense SaMD v3,UK,Critical - Safety,Critical - Safety,24,11.8,0,1794.91,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5067,2026-04-27 07:00:00,InfusiPump Smart,UK,Critical - Safety,Medium - Usability,24,20.4,0,3589.78,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5068,2026-09-29 22:00:00,CardioMonitor Pro X,USA,High - Malfunction,Low - Inquiry,72,47.8,0,3960.1,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5069,2026-09-13 09:00:00,GlucoSense SaMD v3,Japan,Medium - Usability,Medium - Usability,168,222.3,1,28.92,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5070,2026-09-21 21:00:00,GlucoSense SaMD v3,Japan,Low - Inquiry,Low - Inquiry,336,328.0,0,267.61,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5071,2026-04-21 00:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,226.5,1,286.53,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5072,2026-03-06 22:00:00,NeuroPulse Implant,Germany,Medium - Usability,Medium - Usability,168,204.1,1,209.23,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5073,2026-09-28 13:00:00,RespiraVent 500,Japan,Critical - Safety,Critical - Safety,24,20.0,0,1420.97,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5074,2026-09-24 00:00:00,RespiraVent 500,UK,Low - Inquiry,Low - Inquiry,336,135.4,0,131.19,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5075,2026-09-03 17:00:00,InfusiPump Smart,Japan,High - Malfunction,High - Malfunction,72,74.2,1,2111.61,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5076,2026-11-11 18:00:00,CardioMonitor Pro X,UK,Medium - Usability,Medium - Usability,168,217.0,1,185.11,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5077,2026-04-18 02:00:00,NeuroPulse Implant,Canada,High - Malfunction,High - Malfunction,72,66.8,0,3353.75,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5078,2026-06-21 14:00:00,GlucoSense SaMD v3,Germany,Low - Inquiry,Low - Inquiry,336,170.5,0,290.31,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5079,2026-08-06 05:00:00,NeuroPulse Implant,USA,Medium - Usability,High - Malfunction,168,63.2,0,110.19,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5080,2026-05-28 03:00:00,GlucoSense SaMD v3,Germany,Low - Inquiry,Low - Inquiry,336,276.3,0,91.91,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5081,2026-11-24 04:00:00,CardioMonitor Pro X,Japan,Low - Inquiry,Low - Inquiry,336,392.2,1,119.72,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5082,2026-08-02 00:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,87.5,1,496.97,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5083,2026-05-28 09:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,152.4,0,281.71,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5084,2026-08-07 00:00:00,NeuroPulse Implant,UK,Critical - Safety,Critical - Safety,24,14.3,0,3130.58,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5085,2026-09-30 01:00:00,GlucoSense SaMD v3,Germany,Critical - Safety,Critical - Safety,24,28.0,1,999.41,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5086,2026-04-30 10:00:00,CardioMonitor Pro X,Germany,Medium - Usability,Medium - Usability,168,199.6,1,53.5,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5087,2026-07-13 18:00:00,RespiraVent 500,Canada,Low - Inquiry,Low - Inquiry,336,428.7,1,183.16,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5088,2026-06-08 20:00:00,GlucoSense SaMD v3,India,Critical - Safety,Critical - Safety,24,31.2,1,2316.03,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5089,2026-06-26 02:00:00,NeuroPulse Implant,Germany,High - Malfunction,Medium - Usability,72,76.8,1,1839.4,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5090,2026-09-20 02:00:00,CardioMonitor Pro X,Japan,Medium - Usability,Medium - Usability,168,240.1,1,94.94,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5091,2026-07-15 22:00:00,RespiraVent 500,Germany,Low - Inquiry,High - Malfunction,336,466.6,1,183.12,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5092,2026-10-29 05:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,71.6,0,863.35,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5093,2026-08-08 09:00:00,NeuroPulse Implant,USA,Medium - Usability,High - Malfunction,168,136.2,0,92.32,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5094,2026-06-14 01:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,83.7,0,176.77,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5095,2026-11-09 02:00:00,CardioMonitor Pro X,Japan,Low - Inquiry,Critical - Safety,336,242.5,0,275.6,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5096,2026-11-03 12:00:00,CardioMonitor Pro X,Canada,Critical - Safety,Critical - Safety,24,22.9,0,2289.94,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5097,2026-04-19 06:00:00,CardioMonitor Pro X,Germany,Low - Inquiry,Low - Inquiry,336,402.4,1,148.62,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5098,2026-09-03 17:00:00,InfusiPump Smart,USA,Medium - Usability,Medium - Usability,168,237.0,1,92.2,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5099,2026-07-08 14:00:00,InfusiPump Smart,Germany,Medium - Usability,Medium - Usability,168,230.9,1,115.81,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5100,2026-09-27 17:00:00,NeuroPulse Implant,USA,High - Malfunction,High - Malfunction,72,69.8,0,4378.88,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5101,2026-08-19 05:00:00,RespiraVent 500,India,High - Malfunction,High - Malfunction,72,84.4,1,2504.31,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5102,2026-04-19 06:00:00,CardioMonitor Pro X,India,Low - Inquiry,Low - Inquiry,336,475.7,1,169.45,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5103,2026-11-20 01:00:00,CardioMonitor Pro X,Germany,Medium - Usability,Medium - Usability,168,188.0,1,108.46,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5104,2026-10-28 02:00:00,InfusiPump Smart,UK,Low - Inquiry,Low - Inquiry,336,354.7,1,158.66,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5105,2026-07-28 18:00:00,CardioMonitor Pro X,Germany,Medium - Usability,Critical - Safety,168,197.4,1,73.24,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5106,2026-04-06 14:00:00,GlucoSense SaMD v3,India,High - Malfunction,High - Malfunction,72,53.4,0,3153.9,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5107,2026-10-23 03:00:00,InfusiPump Smart,Canada,Critical - Safety,Critical - Safety,24,28.4,1,2035.91,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5108,2026-06-02 15:00:00,RespiraVent 500,India,Medium - Usability,Medium - Usability,168,106.5,0,226.27,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5109,2026-05-14 05:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,176.4,1,63.7,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5110,2026-08-26 08:00:00,GlucoSense SaMD v3,Germany,High - Malfunction,High - Malfunction,72,86.2,1,3980.53,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5111,2026-03-19 16:00:00,RespiraVent 500,Japan,Medium - Usability,Medium - Usability,168,78.6,0,44.13,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5112,2026-04-12 09:00:00,GlucoSense SaMD v3,Japan,Medium - Usability,Low - Inquiry,168,123.3,0,33.37,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5113,2026-09-17 11:00:00,GlucoSense SaMD v3,Japan,Medium - Usability,Medium - Usability,168,98.8,0,252.99,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5114,2026-03-04 10:00:00,NeuroPulse Implant,USA,Critical - Safety,Critical - Safety,24,34.2,1,2594.26,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5115,2026-04-18 06:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,Medium - Usability,168,70.1,0,219.81,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5116,2026-06-05 13:00:00,NeuroPulse Implant,USA,Critical - Safety,Critical - Safety,24,22.7,0,4402.01,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5117,2026-06-22 03:00:00,NeuroPulse Implant,UK,High - Malfunction,High - Malfunction,72,46.3,0,253.56,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5118,2026-10-19 11:00:00,GlucoSense SaMD v3,UK,Critical - Safety,Medium - Usability,24,32.0,1,830.81,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5119,2026-08-31 16:00:00,InfusiPump Smart,UK,High - Malfunction,High - Malfunction,72,57.7,0,2404.1,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5120,2026-05-22 02:00:00,CardioMonitor Pro X,USA,Medium - Usability,High - Malfunction,168,186.3,1,113.28,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5121,2026-08-12 01:00:00,GlucoSense SaMD v3,USA,Medium - Usability,Medium - Usability,168,123.5,0,283.25,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5122,2026-08-14 06:00:00,InfusiPump Smart,India,High - Malfunction,High - Malfunction,72,41.7,0,2035.15,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5123,2026-05-16 18:00:00,NeuroPulse Implant,Germany,Low - Inquiry,Low - Inquiry,336,182.4,0,51.74,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5124,2026-09-20 18:00:00,CardioMonitor Pro X,India,Low - Inquiry,Low - Inquiry,336,228.4,0,286.19,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5125,2026-09-15 07:00:00,InfusiPump Smart,UK,High - Malfunction,High - Malfunction,72,90.8,1,3276.84,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5126,2026-03-07 12:00:00,GlucoSense SaMD v3,Germany,High - Malfunction,High - Malfunction,72,96.3,1,1987.23,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5127,2026-08-08 19:00:00,CardioMonitor Pro X,UK,High - Malfunction,High - Malfunction,72,41.3,0,3380.45,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5128,2026-06-23 06:00:00,CardioMonitor Pro X,Japan,High - Malfunction,High - Malfunction,72,79.8,1,3359.58,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5129,2026-07-19 06:00:00,CardioMonitor Pro X,UK,Medium - Usability,Medium - Usability,168,188.9,1,84.74,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5130,2026-05-04 04:00:00,GlucoSense SaMD v3,Germany,Critical - Safety,Critical - Safety,24,26.8,1,825.99,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5131,2026-07-08 14:00:00,RespiraVent 500,UK,Medium - Usability,High - Malfunction,168,150.9,0,268.49,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5132,2026-05-12 15:00:00,CardioMonitor Pro X,UK,Medium - Usability,Medium - Usability,168,155.9,0,281.99,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5133,2026-11-24 19:00:00,RespiraVent 500,Germany,Medium - Usability,Medium - Usability,168,62.9,0,256.33,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5134,2026-08-23 12:00:00,CardioMonitor Pro X,Canada,Low - Inquiry,Low - Inquiry,336,254.9,0,173.21,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5135,2026-06-29 00:00:00,NeuroPulse Implant,Canada,Medium - Usability,Medium - Usability,168,115.5,0,151.02,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5136,2026-09-23 13:00:00,RespiraVent 500,UK,Critical - Safety,Critical - Safety,24,13.4,0,4442.63,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5137,2026-08-11 14:00:00,NeuroPulse Implant,Germany,Critical - Safety,Critical - Safety,24,30.7,1,1331.87,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5138,2026-11-23 11:00:00,CardioMonitor Pro X,Germany,High - Malfunction,Critical - Safety,72,94.6,1,3586.98,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5139,2026-10-20 21:00:00,NeuroPulse Implant,UK,Medium - Usability,Medium - Usability,168,90.8,0,236.64,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5140,2026-06-04 10:00:00,InfusiPump Smart,Canada,Low - Inquiry,Low - Inquiry,336,398.7,1,251.89,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5141,2026-04-06 08:00:00,GlucoSense SaMD v3,UK,Low - Inquiry,Low - Inquiry,336,186.5,0,106.99,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5142,2026-03-11 08:00:00,CardioMonitor Pro X,USA,High - Malfunction,High - Malfunction,72,76.3,1,3523.51,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5143,2026-09-15 19:00:00,NeuroPulse Implant,UK,Low - Inquiry,Low - Inquiry,336,303.9,0,33.69,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5144,2026-09-05 11:00:00,NeuroPulse Implant,Canada,Low - Inquiry,High - Malfunction,336,229.8,0,82.06,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5145,2026-09-26 07:00:00,GlucoSense SaMD v3,India,High - Malfunction,High - Malfunction,72,73.7,1,1921.17,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5146,2026-03-29 22:00:00,CardioMonitor Pro X,Japan,Medium - Usability,Medium - Usability,168,140.7,0,226.88,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5147,2026-07-16 06:00:00,GlucoSense SaMD v3,Canada,Medium - Usability,Medium - Usability,168,234.6,1,160.54,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5148,2026-10-06 18:00:00,InfusiPump Smart,Japan,Medium - Usability,Medium - Usability,168,148.0,0,118.08,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5149,2026-09-22 08:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,124.1,0,205.19,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5150,2026-11-24 03:00:00,RespiraVent 500,Canada,High - Malfunction,High - Malfunction,72,36.7,0,1341.12,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5151,2026-10-18 06:00:00,RespiraVent 500,USA,Low - Inquiry,High - Malfunction,336,179.8,0,72.04,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5152,2026-05-24 19:00:00,NeuroPulse Implant,USA,Low - Inquiry,Low - Inquiry,336,189.7,0,36.77,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5153,2026-05-12 06:00:00,RespiraVent 500,Germany,Low - Inquiry,Low - Inquiry,336,432.6,1,118.62,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5154,2026-03-22 13:00:00,InfusiPump Smart,UK,High - Malfunction,Low - Inquiry,72,95.6,1,3900.79,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5155,2026-03-02 14:00:00,RespiraVent 500,India,High - Malfunction,Low - Inquiry,72,36.2,0,2588.31,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5156,2026-03-23 02:00:00,NeuroPulse Implant,USA,High - Malfunction,Critical - Safety,72,103.3,1,608.02,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5157,2026-09-04 15:00:00,InfusiPump Smart,Germany,High - Malfunction,Critical - Safety,72,43.9,0,1536.36,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5158,2026-08-05 03:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,Medium - Usability,168,122.7,0,38.69,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5159,2026-10-31 07:00:00,CardioMonitor Pro X,UK,Medium - Usability,Medium - Usability,168,226.4,1,113.69,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5160,2026-06-22 19:00:00,CardioMonitor Pro X,Germany,Low - Inquiry,Medium - Usability,336,263.3,0,154.63,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5161,2026-07-28 21:00:00,NeuroPulse Implant,UK,Low - Inquiry,Low - Inquiry,336,465.7,1,154.0,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5162,2026-05-06 12:00:00,NeuroPulse Implant,UK,Medium - Usability,Medium - Usability,168,144.8,0,169.02,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5163,2026-09-21 00:00:00,CardioMonitor Pro X,Japan,Low - Inquiry,Low - Inquiry,336,343.6,1,117.09,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5164,2026-09-24 18:00:00,RespiraVent 500,Canada,Low - Inquiry,Low - Inquiry,336,311.6,0,72.82,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5165,2026-06-17 08:00:00,CardioMonitor Pro X,Germany,Medium - Usability,Medium - Usability,168,216.0,1,146.72,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5166,2026-07-30 20:00:00,CardioMonitor Pro X,Germany,Medium - Usability,Medium - Usability,168,215.6,1,149.08,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5167,2026-05-10 08:00:00,NeuroPulse Implant,Canada,High - Malfunction,High - Malfunction,72,86.3,1,3480.32,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5168,2026-10-25 21:00:00,InfusiPump Smart,USA,Low - Inquiry,High - Malfunction,336,170.6,0,74.38,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5169,2026-06-11 17:00:00,GlucoSense SaMD v3,India,High - Malfunction,High - Malfunction,72,103.6,1,4424.09,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5170,2026-07-12 17:00:00,InfusiPump Smart,UK,High - Malfunction,High - Malfunction,72,92.3,1,3713.25,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5171,2026-09-23 07:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,98.2,0,134.05,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5172,2026-10-11 19:00:00,GlucoSense SaMD v3,USA,Low - Inquiry,Medium - Usability,336,435.6,1,141.61,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5173,2026-06-06 11:00:00,RespiraVent 500,India,Medium - Usability,Medium - Usability,168,187.8,1,30.66,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5174,2026-09-06 02:00:00,InfusiPump Smart,Japan,Low - Inquiry,Low - Inquiry,336,245.6,0,152.7,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5175,2026-08-24 08:00:00,CardioMonitor Pro X,India,Medium - Usability,Medium - Usability,168,221.3,1,183.0,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5176,2026-07-06 12:00:00,NeuroPulse Implant,Germany,High - Malfunction,High - Malfunction,72,46.8,0,1216.42,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5177,2026-09-07 01:00:00,InfusiPump Smart,Canada,Low - Inquiry,Low - Inquiry,336,256.3,0,116.92,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5178,2026-03-13 15:00:00,RespiraVent 500,Japan,Low - Inquiry,Medium - Usability,336,270.6,0,56.73,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5179,2026-04-12 19:00:00,NeuroPulse Implant,India,High - Malfunction,High - Malfunction,72,66.1,0,3582.17,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5180,2026-06-27 05:00:00,InfusiPump Smart,UK,High - Malfunction,Low - Inquiry,72,57.3,0,2971.94,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5181,2026-10-20 03:00:00,RespiraVent 500,Germany,High - Malfunction,High - Malfunction,72,74.8,1,374.03,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5182,2026-10-01 10:00:00,NeuroPulse Implant,USA,Medium - Usability,Medium - Usability,168,62.9,0,178.83,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5183,2026-10-14 01:00:00,GlucoSense SaMD v3,Canada,Low - Inquiry,Medium - Usability,336,471.6,1,257.14,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5184,2026-05-11 13:00:00,InfusiPump Smart,Germany,Low - Inquiry,Low - Inquiry,336,166.3,0,72.56,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5185,2026-06-10 04:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,182.4,1,154.7,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5186,2026-05-01 10:00:00,GlucoSense SaMD v3,UK,High - Malfunction,High - Malfunction,72,29.4,0,2867.98,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5187,2026-06-20 16:00:00,InfusiPump Smart,Germany,Low - Inquiry,Low - Inquiry,336,448.2,1,134.54,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5188,2026-10-12 15:00:00,RespiraVent 500,Japan,Low - Inquiry,Low - Inquiry,336,343.0,1,67.03,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5189,2026-06-02 17:00:00,GlucoSense SaMD v3,Japan,Critical - Safety,High - Malfunction,24,34.0,1,807.0,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5190,2026-07-14 22:00:00,InfusiPump Smart,Canada,High - Malfunction,High - Malfunction,72,40.1,0,4026.07,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5191,2026-07-16 09:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,104.6,0,150.76,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5192,2026-07-15 16:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,220.1,1,237.27,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5193,2026-08-22 16:00:00,RespiraVent 500,Canada,Medium - Usability,Medium - Usability,168,222.2,1,134.57,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5194,2026-07-19 13:00:00,GlucoSense SaMD v3,Japan,Low - Inquiry,Low - Inquiry,336,480.4,1,86.76,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5195,2026-09-15 13:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,239.5,1,227.4,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5196,2026-08-12 00:00:00,InfusiPump Smart,UK,Low - Inquiry,Low - Inquiry,336,259.8,0,284.31,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5197,2026-05-01 10:00:00,CardioMonitor Pro X,UK,Low - Inquiry,Low - Inquiry,336,459.9,1,221.47,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5198,2026-03-21 10:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,Medium - Usability,168,238.8,1,290.5,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5199,2026-07-24 12:00:00,CardioMonitor Pro X,Japan,Low - Inquiry,High - Malfunction,336,131.6,0,291.95,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5200,2026-08-09 07:00:00,GlucoSense SaMD v3,India,High - Malfunction,High - Malfunction,72,55.9,0,1727.9,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5201,2026-06-29 11:00:00,NeuroPulse Implant,Canada,Critical - Safety,Critical - Safety,24,16.5,0,1069.9,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5202,2026-07-28 08:00:00,RespiraVent 500,USA,Medium - Usability,Medium - Usability,168,207.3,1,209.19,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5203,2026-05-14 02:00:00,NeuroPulse Implant,UK,High - Malfunction,Critical - Safety,72,39.0,0,2965.84,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5204,2026-10-11 21:00:00,InfusiPump Smart,Japan,High - Malfunction,Medium - Usability,72,95.8,1,1887.39,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5205,2026-04-19 20:00:00,GlucoSense SaMD v3,Canada,Low - Inquiry,Low - Inquiry,336,190.1,0,202.59,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5206,2026-09-25 02:00:00,CardioMonitor Pro X,Japan,High - Malfunction,Critical - Safety,72,56.1,0,1410.27,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5207,2026-05-10 18:00:00,RespiraVent 500,USA,High - Malfunction,High - Malfunction,72,85.7,1,1821.87,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5208,2026-09-27 19:00:00,CardioMonitor Pro X,Germany,Medium - Usability,Medium - Usability,168,135.2,0,34.4,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5209,2026-10-31 03:00:00,CardioMonitor Pro X,Germany,Low - Inquiry,Low - Inquiry,336,144.8,0,145.27,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5210,2026-08-27 08:00:00,GlucoSense SaMD v3,India,Critical - Safety,Critical - Safety,24,23.3,0,4046.48,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5211,2026-09-18 01:00:00,NeuroPulse Implant,Japan,High - Malfunction,High - Malfunction,72,37.9,0,1866.25,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5212,2026-03-01 10:00:00,NeuroPulse Implant,Germany,Critical - Safety,Critical - Safety,24,25.6,1,2521.5,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5213,2026-05-10 06:00:00,InfusiPump Smart,Germany,High - Malfunction,High - Malfunction,72,98.3,1,1220.92,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5214,2026-09-01 12:00:00,NeuroPulse Implant,Canada,Medium - Usability,Medium - Usability,168,183.3,1,278.28,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5215,2026-09-18 21:00:00,NeuroPulse Implant,India,Medium - Usability,Medium - Usability,168,101.2,0,59.94,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5216,2026-08-29 12:00:00,RespiraVent 500,Germany,Medium - Usability,Medium - Usability,168,179.3,1,255.69,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5217,2026-03-04 18:00:00,NeuroPulse Implant,USA,High - Malfunction,High - Malfunction,72,42.8,0,3303.02,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5218,2026-05-20 04:00:00,CardioMonitor Pro X,Germany,Low - Inquiry,Low - Inquiry,336,280.6,0,140.08,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5219,2026-03-21 20:00:00,NeuroPulse Implant,Japan,Critical - Safety,High - Malfunction,24,31.4,1,2796.14,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5220,2026-07-18 14:00:00,NeuroPulse Implant,USA,High - Malfunction,High - Malfunction,72,99.6,1,2027.69,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5221,2026-06-30 20:00:00,GlucoSense SaMD v3,USA,High - Malfunction,Low - Inquiry,72,45.0,0,1657.45,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5222,2026-10-22 04:00:00,RespiraVent 500,USA,Low - Inquiry,Low - Inquiry,336,251.0,0,96.25,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5223,2026-05-15 08:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,88.0,1,2587.99,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5224,2026-03-28 10:00:00,GlucoSense SaMD v3,USA,Medium - Usability,Medium - Usability,168,95.4,0,203.99,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5225,2026-09-18 21:00:00,NeuroPulse Implant,India,High - Malfunction,High - Malfunction,72,56.6,0,1011.18,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5226,2026-05-26 13:00:00,GlucoSense SaMD v3,UK,Low - Inquiry,Low - Inquiry,336,319.8,0,163.59,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5227,2026-06-23 18:00:00,CardioMonitor Pro X,Canada,High - Malfunction,High - Malfunction,72,103.7,1,3922.95,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5228,2026-05-14 16:00:00,GlucoSense SaMD v3,USA,Low - Inquiry,Low - Inquiry,336,188.8,0,127.01,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5229,2026-07-24 17:00:00,RespiraVent 500,USA,High - Malfunction,High - Malfunction,72,33.1,0,2996.61,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5230,2026-11-20 04:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,233.9,1,212.81,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5231,2026-08-08 08:00:00,CardioMonitor Pro X,Germany,Low - Inquiry,Low - Inquiry,336,270.9,0,215.72,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5232,2026-05-25 02:00:00,GlucoSense SaMD v3,Germany,Critical - Safety,Critical - Safety,24,23.8,0,1694.66,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5233,2026-10-29 20:00:00,NeuroPulse Implant,UK,Medium - Usability,Medium - Usability,168,68.5,0,229.56,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5234,2026-09-15 01:00:00,GlucoSense SaMD v3,USA,High - Malfunction,Medium - Usability,72,59.9,0,550.55,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5235,2026-08-07 12:00:00,RespiraVent 500,USA,High - Malfunction,Critical - Safety,72,80.3,1,1783.8,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5236,2026-10-10 11:00:00,InfusiPump Smart,Germany,Medium - Usability,Medium - Usability,168,64.0,0,36.89,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5237,2026-04-10 07:00:00,CardioMonitor Pro X,Canada,High - Malfunction,High - Malfunction,72,55.6,0,2562.91,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5238,2026-03-18 22:00:00,GlucoSense SaMD v3,Canada,High - Malfunction,High - Malfunction,72,75.8,1,2274.68,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5239,2026-04-01 11:00:00,GlucoSense SaMD v3,Canada,High - Malfunction,High - Malfunction,72,69.5,0,400.92,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5240,2026-03-23 12:00:00,RespiraVent 500,Japan,High - Malfunction,Low - Inquiry,72,43.1,0,2214.71,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5241,2026-09-25 02:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,Low - Inquiry,168,145.5,0,139.89,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5242,2026-11-20 20:00:00,RespiraVent 500,Canada,Low - Inquiry,High - Malfunction,336,327.9,0,192.62,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5243,2026-08-27 01:00:00,CardioMonitor Pro X,USA,High - Malfunction,High - Malfunction,72,100.5,1,1309.97,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5244,2026-10-29 09:00:00,RespiraVent 500,Canada,Low - Inquiry,Low - Inquiry,336,358.2,1,112.12,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5245,2026-09-05 11:00:00,RespiraVent 500,Canada,Low - Inquiry,Low - Inquiry,336,161.9,0,217.21,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5246,2026-03-12 05:00:00,InfusiPump Smart,Germany,Low - Inquiry,High - Malfunction,336,139.6,0,189.08,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5247,2026-07-20 00:00:00,InfusiPump Smart,Japan,Medium - Usability,Medium - Usability,168,134.0,0,212.39,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5248,2026-04-14 17:00:00,InfusiPump Smart,UK,High - Malfunction,Low - Inquiry,72,62.8,0,3930.91,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5249,2026-08-11 03:00:00,GlucoSense SaMD v3,Germany,High - Malfunction,High - Malfunction,72,84.5,1,1571.39,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5250,2026-10-10 12:00:00,NeuroPulse Implant,India,High - Malfunction,Critical - Safety,72,47.5,0,3079.8,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5251,2026-07-24 06:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,191.6,1,45.2,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5252,2026-05-28 02:00:00,InfusiPump Smart,Japan,High - Malfunction,High - Malfunction,72,90.0,1,537.74,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5253,2026-08-06 03:00:00,RespiraVent 500,USA,Critical - Safety,Critical - Safety,24,19.0,0,923.23,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5254,2026-10-07 10:00:00,NeuroPulse Implant,UK,Medium - Usability,Medium - Usability,168,157.8,0,102.85,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5255,2026-03-31 03:00:00,RespiraVent 500,India,Low - Inquiry,Low - Inquiry,336,215.3,0,283.19,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5256,2026-03-24 11:00:00,RespiraVent 500,Canada,Low - Inquiry,Low - Inquiry,336,135.2,0,253.23,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5257,2026-04-12 22:00:00,GlucoSense SaMD v3,UK,Low - Inquiry,Low - Inquiry,336,456.7,1,293.54,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5258,2026-10-19 05:00:00,InfusiPump Smart,Japan,Low - Inquiry,Low - Inquiry,336,279.7,0,139.38,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5259,2026-03-15 13:00:00,CardioMonitor Pro X,Japan,Low - Inquiry,Low - Inquiry,336,273.9,0,96.73,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5260,2026-03-16 02:00:00,NeuroPulse Implant,Japan,Low - Inquiry,Low - Inquiry,336,308.7,0,201.33,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5261,2026-07-21 17:00:00,GlucoSense SaMD v3,UK,Low - Inquiry,Critical - Safety,336,413.3,1,253.87,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5262,2026-05-02 11:00:00,RespiraVent 500,Canada,Medium - Usability,Medium - Usability,168,87.5,0,89.31,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5263,2026-03-20 02:00:00,RespiraVent 500,UK,Critical - Safety,Critical - Safety,24,33.6,1,1782.02,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5264,2026-04-19 03:00:00,NeuroPulse Implant,Germany,Medium - Usability,Medium - Usability,168,124.6,0,194.21,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5265,2026-09-02 13:00:00,GlucoSense SaMD v3,USA,High - Malfunction,High - Malfunction,72,84.0,1,2239.73,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5266,2026-03-04 00:00:00,CardioMonitor Pro X,India,Low - Inquiry,Low - Inquiry,336,373.1,1,42.92,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5267,2026-07-31 15:00:00,GlucoSense SaMD v3,USA,Low - Inquiry,Low - Inquiry,336,294.6,0,266.11,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5268,2026-10-26 01:00:00,NeuroPulse Implant,Germany,High - Malfunction,Critical - Safety,72,59.6,0,2510.11,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5269,2026-07-10 16:00:00,GlucoSense SaMD v3,USA,High - Malfunction,Low - Inquiry,72,83.7,1,1922.77,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5270,2026-04-05 09:00:00,CardioMonitor Pro X,UK,Medium - Usability,High - Malfunction,168,68.2,0,30.5,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5271,2026-08-16 17:00:00,NeuroPulse Implant,Germany,Medium - Usability,Medium - Usability,168,149.0,0,77.45,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5272,2026-10-16 08:00:00,RespiraVent 500,USA,Low - Inquiry,Low - Inquiry,336,129.8,0,122.71,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5273,2026-04-07 02:00:00,RespiraVent 500,UK,High - Malfunction,Critical - Safety,72,46.8,0,3777.07,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5274,2026-07-25 01:00:00,RespiraVent 500,Germany,High - Malfunction,High - Malfunction,72,60.9,0,2952.29,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5275,2026-06-16 22:00:00,CardioMonitor Pro X,USA,Low - Inquiry,Low - Inquiry,336,348.7,1,268.96,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5276,2026-11-10 00:00:00,CardioMonitor Pro X,Canada,Critical - Safety,Medium - Usability,24,30.7,1,2113.01,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5277,2026-06-12 02:00:00,CardioMonitor Pro X,Canada,Critical - Safety,Critical - Safety,24,24.9,1,326.26,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5278,2026-08-11 03:00:00,RespiraVent 500,USA,Medium - Usability,Medium - Usability,168,186.9,1,28.69,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5279,2026-05-30 11:00:00,GlucoSense SaMD v3,Japan,Low - Inquiry,Low - Inquiry,336,129.6,0,168.62,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5280,2026-08-22 19:00:00,RespiraVent 500,Canada,High - Malfunction,High - Malfunction,72,59.1,0,3566.89,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5281,2026-08-30 02:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,87.1,0,204.52,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5282,2026-07-21 10:00:00,RespiraVent 500,UK,High - Malfunction,High - Malfunction,72,50.4,0,690.18,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5283,2026-11-14 22:00:00,GlucoSense SaMD v3,Canada,Critical - Safety,Critical - Safety,24,9.5,0,1697.24,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5284,2026-03-30 12:00:00,GlucoSense SaMD v3,India,High - Malfunction,High - Malfunction,72,32.5,0,2809.74,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5285,2026-05-20 16:00:00,NeuroPulse Implant,Japan,Critical - Safety,Critical - Safety,24,34.2,1,2087.14,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5286,2026-08-26 15:00:00,GlucoSense SaMD v3,India,Critical - Safety,Critical - Safety,24,9.0,0,2674.87,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5287,2026-04-17 08:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,119.0,0,145.48,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5288,2026-08-15 16:00:00,RespiraVent 500,USA,High - Malfunction,Medium - Usability,72,70.6,0,1156.0,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5289,2026-03-04 19:00:00,RespiraVent 500,USA,High - Malfunction,High - Malfunction,72,38.6,0,4104.92,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5290,2026-07-22 22:00:00,InfusiPump Smart,USA,Low - Inquiry,Low - Inquiry,336,252.9,0,255.02,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5291,2026-04-07 11:00:00,RespiraVent 500,Canada,Critical - Safety,Medium - Usability,24,10.2,0,3351.37,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5292,2026-03-13 08:00:00,GlucoSense SaMD v3,USA,Medium - Usability,Medium - Usability,168,149.1,0,50.98,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5293,2026-09-07 08:00:00,RespiraVent 500,Germany,High - Malfunction,High - Malfunction,72,51.4,0,3138.98,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5294,2026-04-21 11:00:00,CardioMonitor Pro X,Japan,Medium - Usability,Medium - Usability,168,173.5,1,137.09,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5295,2026-10-23 16:00:00,InfusiPump Smart,Canada,Critical - Safety,Critical - Safety,24,14.6,0,4232.91,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5296,2026-10-18 17:00:00,InfusiPump Smart,Canada,Medium - Usability,Medium - Usability,168,101.6,0,263.43,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5297,2026-10-25 08:00:00,CardioMonitor Pro X,USA,Critical - Safety,Low - Inquiry,24,9.3,0,1405.26,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5298,2026-04-19 10:00:00,InfusiPump Smart,India,Low - Inquiry,Low - Inquiry,336,120.0,0,41.87,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5299,2026-10-14 20:00:00,CardioMonitor Pro X,UK,Low - Inquiry,Low - Inquiry,336,412.4,1,259.9,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5300,2026-04-06 10:00:00,CardioMonitor Pro X,Canada,Low - Inquiry,Critical - Safety,336,215.0,0,204.83,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5301,2026-04-15 07:00:00,RespiraVent 500,Canada,Medium - Usability,Medium - Usability,168,114.2,0,208.09,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5302,2026-11-20 21:00:00,CardioMonitor Pro X,Germany,High - Malfunction,High - Malfunction,72,44.5,0,2286.45,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5303,2026-09-18 00:00:00,GlucoSense SaMD v3,UK,High - Malfunction,High - Malfunction,72,86.5,1,4050.87,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5304,2026-09-04 05:00:00,NeuroPulse Implant,Canada,Low - Inquiry,Low - Inquiry,336,300.5,0,187.62,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5305,2026-04-30 05:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,94.4,1,3019.77,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5306,2026-11-19 18:00:00,NeuroPulse Implant,Canada,Low - Inquiry,Low - Inquiry,336,361.6,1,94.37,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5307,2026-10-15 09:00:00,CardioMonitor Pro X,Canada,Low - Inquiry,Low - Inquiry,336,321.2,0,163.55,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5308,2026-07-23 09:00:00,NeuroPulse Implant,UK,Medium - Usability,High - Malfunction,168,64.7,0,219.8,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5309,2026-03-19 15:00:00,RespiraVent 500,USA,Medium - Usability,Medium - Usability,168,82.3,0,230.4,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5310,2026-07-16 18:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,72.3,1,1063.73,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5311,2026-04-26 17:00:00,InfusiPump Smart,Japan,Low - Inquiry,Low - Inquiry,336,328.4,0,109.94,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5312,2026-09-18 09:00:00,InfusiPump Smart,Germany,Medium - Usability,High - Malfunction,168,139.2,0,246.51,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5313,2026-06-20 19:00:00,InfusiPump Smart,Germany,Medium - Usability,Medium - Usability,168,191.5,1,268.04,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5314,2026-09-01 21:00:00,NeuroPulse Implant,Japan,Critical - Safety,Medium - Usability,24,34.2,1,263.35,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5315,2026-03-01 22:00:00,GlucoSense SaMD v3,India,Medium - Usability,Medium - Usability,168,225.0,1,271.77,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5316,2026-04-18 14:00:00,InfusiPump Smart,USA,High - Malfunction,High - Malfunction,72,70.9,0,999.09,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5317,2026-07-11 00:00:00,GlucoSense SaMD v3,UK,High - Malfunction,High - Malfunction,72,86.5,1,1245.8,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5318,2026-08-20 00:00:00,NeuroPulse Implant,Germany,High - Malfunction,High - Malfunction,72,33.9,0,3950.13,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5319,2026-09-25 09:00:00,RespiraVent 500,Germany,Medium - Usability,Medium - Usability,168,144.2,0,213.38,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5320,2026-03-09 04:00:00,CardioMonitor Pro X,UK,High - Malfunction,High - Malfunction,72,89.6,1,1357.25,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5321,2026-07-12 05:00:00,GlucoSense SaMD v3,Japan,Low - Inquiry,Low - Inquiry,336,399.0,1,57.42,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5322,2026-05-15 05:00:00,GlucoSense SaMD v3,UK,High - Malfunction,High - Malfunction,72,48.2,0,680.0,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5323,2026-06-28 00:00:00,CardioMonitor Pro X,Canada,Medium - Usability,Medium - Usability,168,232.3,1,54.53,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5324,2026-08-18 07:00:00,GlucoSense SaMD v3,USA,Low - Inquiry,Low - Inquiry,336,146.5,0,260.08,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5325,2026-04-30 16:00:00,NeuroPulse Implant,Germany,Critical - Safety,Critical - Safety,24,28.4,1,1897.59,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5326,2026-06-15 08:00:00,CardioMonitor Pro X,India,Critical - Safety,Critical - Safety,24,15.6,0,1860.62,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5327,2026-09-22 07:00:00,RespiraVent 500,Germany,High - Malfunction,High - Malfunction,72,55.6,0,1729.61,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5328,2026-06-03 01:00:00,RespiraVent 500,Canada,High - Malfunction,High - Malfunction,72,59.1,0,4142.41,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5329,2026-03-27 20:00:00,InfusiPump Smart,UK,Medium - Usability,Low - Inquiry,168,213.4,1,48.72,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5330,2026-05-06 18:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,226.9,1,205.04,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5331,2026-08-17 16:00:00,CardioMonitor Pro X,Canada,Medium - Usability,Medium - Usability,168,70.6,0,148.31,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5332,2026-07-06 19:00:00,InfusiPump Smart,Germany,Medium - Usability,Critical - Safety,168,74.2,0,222.43,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5333,2026-07-09 03:00:00,CardioMonitor Pro X,Canada,Low - Inquiry,Low - Inquiry,336,355.2,1,165.88,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5334,2026-08-03 08:00:00,RespiraVent 500,Germany,Critical - Safety,Medium - Usability,24,15.0,0,3623.97,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5335,2026-09-02 02:00:00,NeuroPulse Implant,Germany,Medium - Usability,Medium - Usability,168,172.4,1,61.24,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5336,2026-07-23 09:00:00,InfusiPump Smart,Canada,High - Malfunction,High - Malfunction,72,90.2,1,2042.07,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5337,2026-03-12 15:00:00,NeuroPulse Implant,UK,Critical - Safety,Critical - Safety,24,31.8,1,3335.92,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5338,2026-07-18 16:00:00,NeuroPulse Implant,Germany,High - Malfunction,High - Malfunction,72,82.7,1,4114.72,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5339,2026-04-23 22:00:00,CardioMonitor Pro X,UK,High - Malfunction,High - Malfunction,72,31.8,0,2703.1,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5340,2026-10-14 12:00:00,InfusiPump Smart,India,Low - Inquiry,Low - Inquiry,336,436.5,1,60.11,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5341,2026-09-25 22:00:00,GlucoSense SaMD v3,UK,Low - Inquiry,High - Malfunction,336,465.6,1,281.82,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5342,2026-10-19 02:00:00,InfusiPump Smart,Germany,High - Malfunction,Low - Inquiry,72,82.4,1,2082.09,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5343,2026-09-10 06:00:00,RespiraVent 500,India,High - Malfunction,High - Malfunction,72,45.2,0,3851.44,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5344,2026-05-22 08:00:00,NeuroPulse Implant,Germany,Medium - Usability,Medium - Usability,168,74.4,0,244.19,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5345,2026-06-16 17:00:00,NeuroPulse Implant,Germany,Critical - Safety,Medium - Usability,24,32.8,1,1567.09,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5346,2026-05-01 21:00:00,NeuroPulse Implant,Germany,Critical - Safety,High - Malfunction,24,20.5,0,1687.28,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5347,2026-09-25 18:00:00,NeuroPulse Implant,India,Medium - Usability,Medium - Usability,168,151.7,0,103.52,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5348,2026-10-05 13:00:00,InfusiPump Smart,Japan,High - Malfunction,High - Malfunction,72,38.1,0,2728.09,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5349,2026-07-03 20:00:00,InfusiPump Smart,Germany,Medium - Usability,Low - Inquiry,168,132.3,0,36.29,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5350,2026-03-18 03:00:00,NeuroPulse Implant,India,Critical - Safety,Low - Inquiry,24,24.9,1,391.61,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5351,2026-04-19 03:00:00,CardioMonitor Pro X,Japan,Medium - Usability,Medium - Usability,168,144.1,0,53.81,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5352,2026-11-17 12:00:00,GlucoSense SaMD v3,Japan,Low - Inquiry,Low - Inquiry,336,281.8,0,195.39,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5353,2026-05-02 04:00:00,GlucoSense SaMD v3,USA,Critical - Safety,Critical - Safety,24,16.0,0,1582.83,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5354,2026-03-12 03:00:00,GlucoSense SaMD v3,UK,High - Malfunction,Critical - Safety,72,95.6,1,286.59,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5355,2026-06-13 01:00:00,NeuroPulse Implant,UK,High - Malfunction,Critical - Safety,72,94.7,1,636.02,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5356,2026-04-07 05:00:00,RespiraVent 500,Canada,High - Malfunction,High - Malfunction,72,44.0,0,4156.5,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5357,2026-06-29 02:00:00,InfusiPump Smart,Canada,Critical - Safety,Low - Inquiry,24,29.8,1,2489.3,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5358,2026-10-23 14:00:00,RespiraVent 500,Germany,Critical - Safety,Critical - Safety,24,19.6,0,2077.22,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5359,2026-11-13 15:00:00,CardioMonitor Pro X,Germany,Low - Inquiry,Low - Inquiry,336,383.3,1,131.46,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5360,2026-03-23 09:00:00,NeuroPulse Implant,Canada,Critical - Safety,Critical - Safety,24,31.0,1,436.84,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5361,2026-08-24 16:00:00,CardioMonitor Pro X,Canada,Medium - Usability,Medium - Usability,168,196.5,1,112.92,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5362,2026-04-16 20:00:00,GlucoSense SaMD v3,Canada,Medium - Usability,Medium - Usability,168,237.1,1,54.34,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5363,2026-11-04 04:00:00,CardioMonitor Pro X,India,Medium - Usability,Medium - Usability,168,197.6,1,87.06,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5364,2026-03-31 20:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,94.8,0,129.49,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5365,2026-09-02 22:00:00,CardioMonitor Pro X,Canada,Critical - Safety,Critical - Safety,24,34.5,1,1175.25,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5366,2026-05-16 05:00:00,InfusiPump Smart,Germany,Low - Inquiry,Low - Inquiry,336,298.5,0,27.1,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5367,2026-11-02 05:00:00,RespiraVent 500,Japan,Medium - Usability,High - Malfunction,168,89.0,0,82.8,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5368,2026-09-24 03:00:00,NeuroPulse Implant,Canada,Low - Inquiry,Low - Inquiry,336,416.9,1,33.43,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5369,2026-11-10 03:00:00,InfusiPump Smart,USA,High - Malfunction,Medium - Usability,72,93.6,1,4161.57,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5370,2026-04-07 15:00:00,NeuroPulse Implant,USA,High - Malfunction,High - Malfunction,72,96.5,1,251.45,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5371,2026-04-19 11:00:00,GlucoSense SaMD v3,USA,High - Malfunction,High - Malfunction,72,90.2,1,4349.66,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5372,2026-07-08 02:00:00,CardioMonitor Pro X,India,Medium - Usability,Low - Inquiry,168,231.6,1,84.66,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5373,2026-07-17 11:00:00,RespiraVent 500,UK,Critical - Safety,Critical - Safety,24,17.7,0,1953.73,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5374,2026-03-10 13:00:00,NeuroPulse Implant,Japan,Low - Inquiry,Low - Inquiry,336,446.9,1,255.16,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5375,2026-04-22 17:00:00,InfusiPump Smart,Germany,Medium - Usability,Medium - Usability,168,233.7,1,263.97,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5376,2026-10-06 18:00:00,RespiraVent 500,UK,Medium - Usability,Medium - Usability,168,139.9,0,154.78,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5377,2026-06-01 14:00:00,NeuroPulse Implant,USA,Low - Inquiry,Critical - Safety,336,160.7,0,115.29,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5378,2026-04-20 07:00:00,RespiraVent 500,Germany,Medium - Usability,Low - Inquiry,168,188.3,1,205.26,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5379,2026-10-31 16:00:00,NeuroPulse Implant,India,Medium - Usability,Medium - Usability,168,113.7,0,28.87,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5380,2026-08-31 03:00:00,NeuroPulse Implant,USA,Low - Inquiry,Low - Inquiry,336,322.0,0,274.84,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5381,2026-07-29 18:00:00,RespiraVent 500,Japan,Medium - Usability,High - Malfunction,168,112.5,0,55.69,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5382,2026-10-11 13:00:00,RespiraVent 500,Germany,Medium - Usability,Low - Inquiry,168,237.0,1,147.24,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5383,2026-05-03 08:00:00,RespiraVent 500,UK,Critical - Safety,Critical - Safety,24,12.6,0,4394.87,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5384,2026-04-06 17:00:00,RespiraVent 500,UK,Medium - Usability,Medium - Usability,168,189.2,1,40.47,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5385,2026-04-25 13:00:00,RespiraVent 500,India,Medium - Usability,Medium - Usability,168,178.4,1,140.84,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5386,2026-08-02 21:00:00,RespiraVent 500,Japan,Low - Inquiry,Low - Inquiry,336,280.1,0,98.48,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5387,2026-10-06 05:00:00,InfusiPump Smart,India,High - Malfunction,High - Malfunction,72,81.4,1,1235.25,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5388,2026-08-27 11:00:00,GlucoSense SaMD v3,India,High - Malfunction,Critical - Safety,72,87.9,1,1315.78,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5389,2026-05-03 09:00:00,RespiraVent 500,USA,High - Malfunction,Medium - Usability,72,69.5,0,2881.53,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5390,2026-03-01 11:00:00,GlucoSense SaMD v3,Canada,Low - Inquiry,Low - Inquiry,336,172.6,0,239.09,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5391,2026-05-29 07:00:00,NeuroPulse Implant,UK,Low - Inquiry,High - Malfunction,336,463.7,1,117.98,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5392,2026-10-21 07:00:00,CardioMonitor Pro X,India,Low - Inquiry,High - Malfunction,336,238.1,0,294.66,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5393,2026-06-28 05:00:00,InfusiPump Smart,USA,Low - Inquiry,Low - Inquiry,336,330.0,0,37.57,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5394,2026-10-04 18:00:00,RespiraVent 500,UK,Low - Inquiry,Low - Inquiry,336,291.9,0,66.79,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5395,2026-04-07 06:00:00,CardioMonitor Pro X,USA,Critical - Safety,Critical - Safety,24,30.2,1,623.31,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5396,2026-07-11 18:00:00,RespiraVent 500,USA,Low - Inquiry,Low - Inquiry,336,302.8,0,80.1,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5397,2026-03-15 16:00:00,NeuroPulse Implant,Japan,Medium - Usability,Low - Inquiry,168,216.4,1,132.22,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5398,2026-05-21 16:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,186.9,1,112.74,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5399,2026-03-23 19:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,Medium - Usability,168,180.5,1,287.85,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5400,2026-06-30 05:00:00,InfusiPump Smart,USA,Medium - Usability,Medium - Usability,168,122.8,0,99.7,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5401,2026-09-19 10:00:00,RespiraVent 500,Japan,Medium - Usability,Medium - Usability,168,91.4,0,274.6,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5402,2026-11-13 07:00:00,InfusiPump Smart,USA,Medium - Usability,Medium - Usability,168,178.3,1,243.71,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5403,2026-06-19 04:00:00,RespiraVent 500,India,Medium - Usability,Critical - Safety,168,201.2,1,51.75,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5404,2026-11-20 01:00:00,GlucoSense SaMD v3,Canada,High - Malfunction,High - Malfunction,72,50.0,0,1828.47,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5405,2026-04-04 22:00:00,NeuroPulse Implant,Germany,High - Malfunction,High - Malfunction,72,48.4,0,2884.78,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5406,2026-05-01 20:00:00,GlucoSense SaMD v3,Germany,Low - Inquiry,Low - Inquiry,336,236.6,0,91.66,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5407,2026-06-08 03:00:00,NeuroPulse Implant,Germany,Medium - Usability,Medium - Usability,168,201.7,1,240.52,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5408,2026-11-20 01:00:00,InfusiPump Smart,Germany,Medium - Usability,Medium - Usability,168,113.2,0,280.09,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5409,2026-05-05 15:00:00,NeuroPulse Implant,Canada,Medium - Usability,Medium - Usability,168,200.2,1,231.72,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5410,2026-04-21 19:00:00,RespiraVent 500,USA,Medium - Usability,High - Malfunction,168,162.7,0,164.31,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5411,2026-07-30 11:00:00,NeuroPulse Implant,Germany,Low - Inquiry,Low - Inquiry,336,456.2,1,121.06,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5412,2026-06-21 11:00:00,NeuroPulse Implant,Germany,Low - Inquiry,High - Malfunction,336,250.2,0,128.9,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5413,2026-04-21 00:00:00,GlucoSense SaMD v3,UK,Low - Inquiry,Low - Inquiry,336,335.0,0,140.56,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5414,2026-11-22 20:00:00,CardioMonitor Pro X,Germany,Critical - Safety,Critical - Safety,24,32.6,1,468.56,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5415,2026-04-28 09:00:00,InfusiPump Smart,India,Medium - Usability,Low - Inquiry,168,194.6,1,122.29,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5416,2026-03-31 21:00:00,RespiraVent 500,USA,Medium - Usability,Low - Inquiry,168,172.8,1,157.68,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5417,2026-11-11 03:00:00,InfusiPump Smart,Canada,Medium - Usability,Medium - Usability,168,134.7,0,27.72,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5418,2026-08-06 18:00:00,GlucoSense SaMD v3,Germany,High - Malfunction,Critical - Safety,72,44.1,0,4066.21,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5419,2026-09-02 17:00:00,InfusiPump Smart,USA,High - Malfunction,High - Malfunction,72,86.9,1,2979.41,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5420,2026-08-07 08:00:00,NeuroPulse Implant,Canada,Low - Inquiry,Low - Inquiry,336,394.2,1,137.89,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5421,2026-10-05 10:00:00,NeuroPulse Implant,USA,Critical - Safety,Critical - Safety,24,30.7,1,3262.21,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5422,2026-09-21 12:00:00,NeuroPulse Implant,Germany,Low - Inquiry,Low - Inquiry,336,362.0,1,279.47,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5423,2026-08-14 19:00:00,InfusiPump Smart,Germany,High - Malfunction,High - Malfunction,72,64.8,0,555.37,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5424,2026-09-04 05:00:00,NeuroPulse Implant,UK,Low - Inquiry,Low - Inquiry,336,178.2,0,257.84,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5425,2026-05-08 14:00:00,NeuroPulse Implant,USA,High - Malfunction,High - Malfunction,72,37.6,0,3427.51,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5426,2026-04-20 04:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,91.6,1,1598.12,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5427,2026-09-16 11:00:00,InfusiPump Smart,Canada,Low - Inquiry,Low - Inquiry,336,311.5,0,181.05,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5428,2026-10-29 03:00:00,RespiraVent 500,USA,High - Malfunction,High - Malfunction,72,92.0,1,1996.04,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5429,2026-06-16 18:00:00,RespiraVent 500,India,Medium - Usability,Medium - Usability,168,192.7,1,130.12,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5430,2026-03-14 03:00:00,RespiraVent 500,India,Medium - Usability,Medium - Usability,168,152.1,0,33.49,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5431,2026-06-03 16:00:00,CardioMonitor Pro X,India,High - Malfunction,High - Malfunction,72,100.7,1,683.39,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5432,2026-10-09 10:00:00,RespiraVent 500,Japan,High - Malfunction,High - Malfunction,72,88.6,1,1189.76,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5433,2026-06-22 00:00:00,NeuroPulse Implant,India,High - Malfunction,High - Malfunction,72,42.2,0,2065.36,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5434,2026-04-07 14:00:00,GlucoSense SaMD v3,Canada,Medium - Usability,Medium - Usability,168,147.6,0,58.74,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5435,2026-04-12 03:00:00,InfusiPump Smart,India,Critical - Safety,Critical - Safety,24,22.8,0,2421.7,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5436,2026-06-20 03:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Critical - Safety,168,175.4,1,183.92,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5437,2026-05-22 14:00:00,RespiraVent 500,Canada,Critical - Safety,Critical - Safety,24,29.9,1,1203.49,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5438,2026-03-20 09:00:00,NeuroPulse Implant,Japan,High - Malfunction,High - Malfunction,72,29.5,0,2428.32,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5439,2026-07-11 14:00:00,GlucoSense SaMD v3,USA,Critical - Safety,Low - Inquiry,24,17.3,0,2879.39,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5440,2026-06-04 09:00:00,GlucoSense SaMD v3,Canada,Critical - Safety,High - Malfunction,24,21.9,0,2429.02,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5441,2026-07-20 01:00:00,GlucoSense SaMD v3,Canada,Medium - Usability,Medium - Usability,168,243.0,1,70.12,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5442,2026-10-12 10:00:00,CardioMonitor Pro X,USA,High - Malfunction,High - Malfunction,72,83.1,1,2346.58,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5443,2026-10-27 00:00:00,RespiraVent 500,Canada,Medium - Usability,Critical - Safety,168,76.7,0,259.44,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5444,2026-06-15 03:00:00,InfusiPump Smart,USA,Medium - Usability,Medium - Usability,168,179.5,1,192.18,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5445,2026-06-30 00:00:00,InfusiPump Smart,Canada,High - Malfunction,High - Malfunction,72,57.1,0,4340.76,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5446,2026-07-31 16:00:00,GlucoSense SaMD v3,India,High - Malfunction,Medium - Usability,72,41.9,0,4015.71,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5447,2026-05-09 15:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,92.4,0,210.27,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5448,2026-04-14 22:00:00,InfusiPump Smart,India,High - Malfunction,High - Malfunction,72,58.7,0,2750.19,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5449,2026-04-07 03:00:00,CardioMonitor Pro X,India,High - Malfunction,Critical - Safety,72,48.4,0,1721.49,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5450,2026-04-23 00:00:00,InfusiPump Smart,India,Critical - Safety,Critical - Safety,24,12.2,0,3728.55,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5451,2026-07-28 09:00:00,NeuroPulse Implant,UK,Medium - Usability,Medium - Usability,168,173.4,1,285.46,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5452,2026-04-24 14:00:00,InfusiPump Smart,UK,High - Malfunction,High - Malfunction,72,56.5,0,2830.94,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5453,2026-04-12 08:00:00,CardioMonitor Pro X,UK,High - Malfunction,High - Malfunction,72,66.2,0,3784.11,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5454,2026-04-03 01:00:00,GlucoSense SaMD v3,Canada,Medium - Usability,Medium - Usability,168,225.3,1,195.89,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5455,2026-09-23 11:00:00,CardioMonitor Pro X,Canada,Medium - Usability,Medium - Usability,168,172.3,1,231.98,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5456,2026-08-18 19:00:00,CardioMonitor Pro X,India,High - Malfunction,Medium - Usability,72,82.1,1,2400.15,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5457,2026-09-08 16:00:00,GlucoSense SaMD v3,India,Low - Inquiry,Low - Inquiry,336,382.8,1,73.21,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5458,2026-07-30 01:00:00,CardioMonitor Pro X,USA,Low - Inquiry,Low - Inquiry,336,440.3,1,81.71,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5459,2026-03-19 00:00:00,GlucoSense SaMD v3,Canada,Medium - Usability,Medium - Usability,168,192.4,1,191.64,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5460,2026-03-15 15:00:00,InfusiPump Smart,Germany,Medium - Usability,Medium - Usability,168,206.9,1,287.81,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5461,2026-06-23 00:00:00,NeuroPulse Implant,UK,Low - Inquiry,Low - Inquiry,336,373.4,1,127.91,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5462,2026-09-04 04:00:00,InfusiPump Smart,Canada,Medium - Usability,High - Malfunction,168,207.2,1,164.02,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5463,2026-08-19 12:00:00,NeuroPulse Implant,USA,High - Malfunction,High - Malfunction,72,75.8,1,2326.82,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5464,2026-11-13 22:00:00,RespiraVent 500,UK,Medium - Usability,High - Malfunction,168,226.1,1,85.02,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5465,2026-11-23 12:00:00,RespiraVent 500,Japan,Medium - Usability,Medium - Usability,168,205.7,1,93.29,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5466,2026-05-18 12:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,75.4,1,806.91,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5467,2026-05-25 06:00:00,InfusiPump Smart,Germany,Medium - Usability,Medium - Usability,168,198.2,1,91.19,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5468,2026-03-19 01:00:00,RespiraVent 500,UK,Low - Inquiry,Low - Inquiry,336,193.4,0,224.48,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5469,2026-07-04 18:00:00,GlucoSense SaMD v3,India,Medium - Usability,Medium - Usability,168,226.7,1,135.09,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5470,2026-08-01 10:00:00,CardioMonitor Pro X,Canada,High - Malfunction,High - Malfunction,72,54.0,0,1728.27,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5471,2026-05-20 11:00:00,GlucoSense SaMD v3,India,Medium - Usability,Low - Inquiry,168,166.7,0,219.11,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5472,2026-11-21 06:00:00,InfusiPump Smart,Germany,High - Malfunction,High - Malfunction,72,31.3,0,2502.34,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5473,2026-06-08 13:00:00,CardioMonitor Pro X,Japan,Medium - Usability,Medium - Usability,168,221.9,1,119.11,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5474,2026-09-14 19:00:00,RespiraVent 500,Canada,High - Malfunction,High - Malfunction,72,79.6,1,2404.74,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5475,2026-03-17 21:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,70.3,0,81.77,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5476,2026-10-02 01:00:00,NeuroPulse Implant,Japan,Medium - Usability,Low - Inquiry,168,153.2,0,33.62,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5477,2026-09-23 03:00:00,NeuroPulse Implant,UK,Critical - Safety,Critical - Safety,24,32.1,1,3292.08,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5478,2026-04-16 08:00:00,NeuroPulse Implant,Germany,High - Malfunction,Low - Inquiry,72,92.9,1,3737.15,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5479,2026-03-16 07:00:00,InfusiPump Smart,USA,Medium - Usability,Medium - Usability,168,222.3,1,271.69,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5480,2026-07-08 13:00:00,CardioMonitor Pro X,UK,Critical - Safety,Medium - Usability,24,32.0,1,1664.67,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5481,2026-05-03 01:00:00,CardioMonitor Pro X,USA,Critical - Safety,Critical - Safety,24,18.8,0,3269.02,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5482,2026-03-19 06:00:00,InfusiPump Smart,India,Critical - Safety,Medium - Usability,24,26.1,1,2589.89,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5483,2026-07-06 14:00:00,NeuroPulse Implant,India,Low - Inquiry,Low - Inquiry,336,201.6,0,234.88,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5484,2026-06-20 04:00:00,CardioMonitor Pro X,Canada,Medium - Usability,Medium - Usability,168,111.2,0,291.7,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5485,2026-06-04 09:00:00,NeuroPulse Implant,USA,High - Malfunction,High - Malfunction,72,74.6,1,3028.96,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5486,2026-05-26 05:00:00,CardioMonitor Pro X,Japan,Critical - Safety,Critical - Safety,24,30.8,1,833.21,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5487,2026-04-19 16:00:00,RespiraVent 500,Japan,Medium - Usability,Medium - Usability,168,237.4,1,47.02,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5488,2026-07-30 10:00:00,InfusiPump Smart,Japan,Low - Inquiry,Low - Inquiry,336,143.9,0,251.21,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5489,2026-05-26 22:00:00,RespiraVent 500,USA,Medium - Usability,Medium - Usability,168,145.3,0,279.32,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5490,2026-04-28 19:00:00,GlucoSense SaMD v3,Canada,High - Malfunction,High - Malfunction,72,38.5,0,1519.99,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5491,2026-10-02 08:00:00,RespiraVent 500,UK,High - Malfunction,High - Malfunction,72,44.8,0,2867.16,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5492,2026-03-14 01:00:00,NeuroPulse Implant,Germany,High - Malfunction,Medium - Usability,72,100.3,1,2836.73,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5493,2026-04-30 20:00:00,CardioMonitor Pro X,Germany,Low - Inquiry,Critical - Safety,336,349.3,1,221.51,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5494,2026-10-22 02:00:00,CardioMonitor Pro X,Canada,Medium - Usability,Critical - Safety,168,96.1,0,192.17,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5495,2026-05-13 22:00:00,GlucoSense SaMD v3,India,Low - Inquiry,Low - Inquiry,336,232.1,0,90.16,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5496,2026-03-03 05:00:00,GlucoSense SaMD v3,Japan,Medium - Usability,Medium - Usability,168,187.6,1,252.11,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5497,2026-07-17 13:00:00,GlucoSense SaMD v3,India,Medium - Usability,Medium - Usability,168,218.0,1,287.39,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5498,2026-08-03 17:00:00,InfusiPump Smart,Japan,Low - Inquiry,Low - Inquiry,336,227.2,0,290.96,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5499,2026-06-22 06:00:00,GlucoSense SaMD v3,India,Critical - Safety,Critical - Safety,24,10.9,0,2982.85,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5500,2026-10-28 14:00:00,NeuroPulse Implant,UK,Low - Inquiry,Low - Inquiry,336,325.3,0,269.5,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5501,2026-03-31 09:00:00,NeuroPulse Implant,USA,Medium - Usability,Medium - Usability,168,129.2,0,249.25,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5502,2026-08-08 06:00:00,CardioMonitor Pro X,Canada,Medium - Usability,Medium - Usability,168,80.2,0,112.84,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5503,2026-10-12 19:00:00,NeuroPulse Implant,USA,Critical - Safety,Critical - Safety,24,17.2,0,3863.87,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5504,2026-04-16 09:00:00,InfusiPump Smart,India,Low - Inquiry,Low - Inquiry,336,319.5,0,253.98,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5505,2026-03-27 07:00:00,CardioMonitor Pro X,Japan,Low - Inquiry,Low - Inquiry,336,382.8,1,165.19,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5506,2026-11-01 03:00:00,GlucoSense SaMD v3,Japan,Medium - Usability,Medium - Usability,168,187.3,1,276.4,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5507,2026-11-19 13:00:00,NeuroPulse Implant,India,Medium - Usability,Medium - Usability,168,161.2,0,48.25,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5508,2026-10-20 07:00:00,CardioMonitor Pro X,Japan,Medium - Usability,Critical - Safety,168,161.8,0,145.2,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5509,2026-04-28 11:00:00,RespiraVent 500,Japan,Critical - Safety,High - Malfunction,24,22.8,0,3848.02,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5510,2026-07-13 00:00:00,NeuroPulse Implant,UK,High - Malfunction,High - Malfunction,72,90.4,1,1179.45,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5511,2026-09-09 15:00:00,InfusiPump Smart,Germany,High - Malfunction,Critical - Safety,72,30.4,0,3330.87,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5512,2026-03-28 04:00:00,CardioMonitor Pro X,UK,Medium - Usability,Medium - Usability,168,236.3,1,141.64,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5513,2026-05-26 07:00:00,RespiraVent 500,Japan,High - Malfunction,High - Malfunction,72,84.4,1,2896.03,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5514,2026-06-28 12:00:00,CardioMonitor Pro X,UK,High - Malfunction,Medium - Usability,72,75.3,1,3425.8,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5515,2026-09-28 15:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,Medium - Usability,168,75.5,0,198.44,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5516,2026-05-12 18:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,High - Malfunction,168,132.4,0,174.52,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5517,2026-08-04 05:00:00,InfusiPump Smart,India,High - Malfunction,High - Malfunction,72,103.9,1,2646.3,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5518,2026-03-11 03:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,69.8,0,1778.72,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5519,2026-05-23 21:00:00,InfusiPump Smart,Germany,High - Malfunction,High - Malfunction,72,29.2,0,3286.34,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5520,2026-10-18 05:00:00,GlucoSense SaMD v3,India,Medium - Usability,Medium - Usability,168,231.0,1,226.56,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5521,2026-07-25 01:00:00,GlucoSense SaMD v3,UK,High - Malfunction,High - Malfunction,72,81.8,1,3767.22,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5522,2026-10-04 04:00:00,CardioMonitor Pro X,UK,Medium - Usability,Medium - Usability,168,176.0,1,197.51,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5523,2026-08-10 18:00:00,RespiraVent 500,UK,High - Malfunction,High - Malfunction,72,86.5,1,4338.96,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5524,2026-11-13 18:00:00,InfusiPump Smart,UK,High - Malfunction,High - Malfunction,72,74.8,1,3771.32,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5525,2026-05-09 19:00:00,RespiraVent 500,Canada,Low - Inquiry,Low - Inquiry,336,199.4,0,109.15,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5526,2026-08-24 18:00:00,RespiraVent 500,Japan,High - Malfunction,Low - Inquiry,72,40.8,0,2139.08,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5527,2026-03-16 05:00:00,InfusiPump Smart,India,High - Malfunction,Medium - Usability,72,47.7,0,4004.18,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5528,2026-10-23 11:00:00,RespiraVent 500,USA,High - Malfunction,High - Malfunction,72,33.0,0,2186.24,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5529,2026-11-12 12:00:00,RespiraVent 500,USA,Medium - Usability,Medium - Usability,168,128.6,0,47.09,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5530,2026-08-25 03:00:00,GlucoSense SaMD v3,UK,Medium - Usability,Medium - Usability,168,140.8,0,33.45,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5531,2026-07-14 13:00:00,RespiraVent 500,Germany,Medium - Usability,Medium - Usability,168,162.6,0,244.48,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5532,2026-06-04 07:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,171.8,1,50.56,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5533,2026-11-02 21:00:00,InfusiPump Smart,UK,Critical - Safety,Critical - Safety,24,19.1,0,2437.89,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5534,2026-03-30 06:00:00,CardioMonitor Pro X,Germany,High - Malfunction,Medium - Usability,72,65.3,0,3543.9,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5535,2026-11-10 21:00:00,RespiraVent 500,Canada,Low - Inquiry,Low - Inquiry,336,153.3,0,240.16,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5536,2026-06-04 10:00:00,RespiraVent 500,USA,Critical - Safety,Critical - Safety,24,28.2,1,2321.01,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5537,2026-07-29 14:00:00,RespiraVent 500,USA,Medium - Usability,Medium - Usability,168,176.7,1,297.06,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5538,2026-07-08 06:00:00,GlucoSense SaMD v3,UK,High - Malfunction,Medium - Usability,72,31.6,0,676.56,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5539,2026-07-12 11:00:00,CardioMonitor Pro X,India,High - Malfunction,High - Malfunction,72,46.3,0,2333.26,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5540,2026-11-18 07:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,Medium - Usability,168,241.2,1,90.86,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5541,2026-08-06 04:00:00,NeuroPulse Implant,Germany,Medium - Usability,Medium - Usability,168,220.5,1,232.13,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5542,2026-07-02 14:00:00,CardioMonitor Pro X,India,Medium - Usability,Medium - Usability,168,192.9,1,41.41,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5543,2026-04-07 00:00:00,RespiraVent 500,Japan,High - Malfunction,High - Malfunction,72,56.5,0,3530.62,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5544,2026-03-01 22:00:00,NeuroPulse Implant,India,Medium - Usability,High - Malfunction,168,150.9,0,135.4,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5545,2026-09-03 10:00:00,GlucoSense SaMD v3,Germany,High - Malfunction,High - Malfunction,72,34.5,0,3648.42,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5546,2026-06-22 09:00:00,CardioMonitor Pro X,Japan,Medium - Usability,Medium - Usability,168,94.0,0,80.18,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5547,2026-07-05 13:00:00,InfusiPump Smart,UK,Low - Inquiry,Low - Inquiry,336,388.3,1,83.94,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5548,2026-05-12 11:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,139.7,0,56.53,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5549,2026-04-21 15:00:00,NeuroPulse Implant,Japan,Low - Inquiry,Low - Inquiry,336,288.0,0,101.98,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5550,2026-05-20 04:00:00,GlucoSense SaMD v3,Japan,High - Malfunction,High - Malfunction,72,70.0,0,1532.2,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5551,2026-04-29 01:00:00,GlucoSense SaMD v3,India,High - Malfunction,High - Malfunction,72,38.0,0,1095.95,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5552,2026-06-11 13:00:00,CardioMonitor Pro X,Germany,High - Malfunction,High - Malfunction,72,46.5,0,662.46,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5553,2026-03-16 22:00:00,RespiraVent 500,Canada,Critical - Safety,Critical - Safety,24,28.3,1,781.95,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5554,2026-07-08 06:00:00,GlucoSense SaMD v3,UK,Low - Inquiry,Low - Inquiry,336,405.7,1,185.36,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5555,2026-10-29 20:00:00,NeuroPulse Implant,USA,Critical - Safety,Critical - Safety,24,21.2,0,2928.02,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5556,2026-07-04 22:00:00,NeuroPulse Implant,Germany,High - Malfunction,High - Malfunction,72,60.8,0,3520.05,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5557,2026-09-06 02:00:00,InfusiPump Smart,India,Medium - Usability,Medium - Usability,168,222.0,1,92.05,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5558,2026-06-27 08:00:00,RespiraVent 500,UK,High - Malfunction,High - Malfunction,72,36.4,0,1875.83,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5559,2026-05-13 17:00:00,NeuroPulse Implant,USA,Medium - Usability,Medium - Usability,168,219.9,1,163.76,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5560,2026-06-16 04:00:00,InfusiPump Smart,Germany,High - Malfunction,High - Malfunction,72,47.3,0,294.4,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5561,2026-06-04 18:00:00,NeuroPulse Implant,UK,Critical - Safety,Critical - Safety,24,28.1,1,2476.12,Unexpected alarm failure on NeuroPulse Implant during patient monitoring; clinical intervention required.
+CAPA-5562,2026-07-18 08:00:00,RespiraVent 500,Germany,Medium - Usability,Medium - Usability,168,147.8,0,213.7,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5563,2026-03-24 22:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,87.8,0,243.91,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5564,2026-07-31 20:00:00,CardioMonitor Pro X,Canada,Medium - Usability,Medium - Usability,168,70.8,0,163.01,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5565,2026-09-28 15:00:00,CardioMonitor Pro X,UK,High - Malfunction,High - Malfunction,72,62.0,0,1566.57,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5566,2026-08-21 15:00:00,InfusiPump Smart,USA,Low - Inquiry,Low - Inquiry,336,261.2,0,124.01,Customer requested calibration certificate and IFU clarification for InfusiPump Smart.
+CAPA-5567,2026-08-28 21:00:00,NeuroPulse Implant,USA,Low - Inquiry,Low - Inquiry,336,336.1,1,162.76,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5568,2026-11-14 01:00:00,CardioMonitor Pro X,Canada,High - Malfunction,High - Malfunction,72,61.2,0,535.57,Battery drain and intermittent telemetry dropout reported on CardioMonitor Pro X unit.
+CAPA-5569,2026-07-14 22:00:00,RespiraVent 500,India,High - Malfunction,High - Malfunction,72,25.6,0,3669.86,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5570,2026-07-09 12:00:00,GlucoSense SaMD v3,Germany,Medium - Usability,Medium - Usability,168,103.3,0,248.34,UI latency and delayed waveform sync after firmware update on GlucoSense SaMD v3.
+CAPA-5571,2026-08-31 14:00:00,RespiraVent 500,USA,High - Malfunction,Low - Inquiry,72,80.2,1,1893.53,Battery drain and intermittent telemetry dropout reported on RespiraVent 500 unit.
+CAPA-5572,2026-10-30 20:00:00,InfusiPump Smart,Japan,Critical - Safety,Critical - Safety,24,33.2,1,413.83,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5573,2026-04-15 17:00:00,NeuroPulse Implant,Germany,High - Malfunction,High - Malfunction,72,57.7,0,3595.42,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5574,2026-05-30 20:00:00,GlucoSense SaMD v3,USA,High - Malfunction,High - Malfunction,72,97.0,1,1864.93,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5575,2026-09-06 15:00:00,CardioMonitor Pro X,USA,Medium - Usability,Medium - Usability,168,134.0,0,106.21,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5576,2026-10-26 21:00:00,NeuroPulse Implant,Japan,High - Malfunction,High - Malfunction,72,103.9,1,2848.8,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5577,2026-06-05 04:00:00,CardioMonitor Pro X,Germany,Critical - Safety,Critical - Safety,24,18.1,0,1812.17,Unexpected alarm failure on CardioMonitor Pro X during patient monitoring; clinical intervention required.
+CAPA-5578,2026-11-22 20:00:00,InfusiPump Smart,Canada,Medium - Usability,Medium - Usability,168,87.3,0,201.26,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5579,2026-03-14 18:00:00,InfusiPump Smart,India,Medium - Usability,Medium - Usability,168,193.6,1,240.59,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5580,2026-07-10 08:00:00,GlucoSense SaMD v3,India,Low - Inquiry,High - Malfunction,336,332.4,0,241.59,Customer requested calibration certificate and IFU clarification for GlucoSense SaMD v3.
+CAPA-5581,2026-07-30 00:00:00,RespiraVent 500,Germany,Critical - Safety,Critical - Safety,24,27.7,1,609.43,Unexpected alarm failure on RespiraVent 500 during patient monitoring; clinical intervention required.
+CAPA-5582,2026-04-21 06:00:00,InfusiPump Smart,UK,Medium - Usability,Medium - Usability,168,162.1,0,264.8,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5583,2026-05-12 04:00:00,NeuroPulse Implant,India,High - Malfunction,Low - Inquiry,72,87.2,1,655.67,Battery drain and intermittent telemetry dropout reported on NeuroPulse Implant unit.
+CAPA-5584,2026-03-25 07:00:00,RespiraVent 500,Germany,Low - Inquiry,Low - Inquiry,336,163.5,0,92.41,Customer requested calibration certificate and IFU clarification for RespiraVent 500.
+CAPA-5585,2026-10-01 11:00:00,CardioMonitor Pro X,UK,Medium - Usability,Low - Inquiry,168,166.0,0,226.99,UI latency and delayed waveform sync after firmware update on CardioMonitor Pro X.
+CAPA-5586,2026-05-20 02:00:00,RespiraVent 500,Canada,Medium - Usability,Medium - Usability,168,212.3,1,286.44,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5587,2026-10-20 05:00:00,InfusiPump Smart,Japan,Critical - Safety,Medium - Usability,24,33.5,1,2186.16,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5588,2026-04-27 04:00:00,NeuroPulse Implant,Japan,Medium - Usability,Medium - Usability,168,90.0,0,152.01,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5589,2026-07-16 11:00:00,RespiraVent 500,UK,Medium - Usability,Medium - Usability,168,217.2,1,65.97,UI latency and delayed waveform sync after firmware update on RespiraVent 500.
+CAPA-5590,2026-08-09 01:00:00,InfusiPump Smart,UK,High - Malfunction,High - Malfunction,72,92.9,1,201.47,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5591,2026-09-15 15:00:00,GlucoSense SaMD v3,Canada,Critical - Safety,Critical - Safety,24,27.5,1,987.46,Unexpected alarm failure on GlucoSense SaMD v3 during patient monitoring; clinical intervention required.
+CAPA-5592,2026-09-06 17:00:00,NeuroPulse Implant,UK,Medium - Usability,Medium - Usability,168,95.6,0,292.66,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5593,2026-08-28 19:00:00,CardioMonitor Pro X,UK,Low - Inquiry,Low - Inquiry,336,442.2,1,181.61,Customer requested calibration certificate and IFU clarification for CardioMonitor Pro X.
+CAPA-5594,2026-10-27 20:00:00,InfusiPump Smart,India,Critical - Safety,Critical - Safety,24,11.4,0,3937.11,Unexpected alarm failure on InfusiPump Smart during patient monitoring; clinical intervention required.
+CAPA-5595,2026-03-29 02:00:00,GlucoSense SaMD v3,UK,High - Malfunction,High - Malfunction,72,65.4,0,667.23,Battery drain and intermittent telemetry dropout reported on GlucoSense SaMD v3 unit.
+CAPA-5596,2026-09-08 19:00:00,NeuroPulse Implant,Japan,Medium - Usability,Critical - Safety,168,216.4,1,102.54,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
+CAPA-5597,2026-09-28 21:00:00,InfusiPump Smart,Canada,High - Malfunction,High - Malfunction,72,72.8,1,2941.6,Battery drain and intermittent telemetry dropout reported on InfusiPump Smart unit.
+CAPA-5598,2026-09-02 03:00:00,NeuroPulse Implant,Japan,Low - Inquiry,Low - Inquiry,336,258.4,0,292.4,Customer requested calibration certificate and IFU clarification for NeuroPulse Implant.
+CAPA-5599,2026-03-01 12:00:00,InfusiPump Smart,USA,Medium - Usability,Medium - Usability,168,77.4,0,154.34,UI latency and delayed waveform sync after firmware update on InfusiPump Smart.
+CAPA-5600,2026-05-06 04:00:00,NeuroPulse Implant,UK,Medium - Usability,High - Malfunction,168,119.2,0,272.61,UI latency and delayed waveform sync after firmware update on NeuroPulse Implant.
